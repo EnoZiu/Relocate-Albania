@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eno Ziu | Relocation Specialist Albania</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fb;
+            color: #1a1a1a;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+            url('https://images.unsplash.com/photo-1555992336-03a23c4a2e54');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 70px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 26px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background-color: #0b3d91;
+            color: white;
+        }
+
+        .whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Eno Ziu</h1>
+    <p>Premium Relocation Services Across Albania</p>
+</header>
+
+<section>
+    <h2>About My Services</h2>
+    <p>
+        I provide professional, full-service relocation support throughout Albania.
+        Whether you are moving as an investor, family, digital nomad, entrepreneur,
+        or private individual, I manage every step of your transition with discretion,
+        efficiency, and local expertise.
+    </p>
+</section>
+
+<section>
+    <h2>Professional Services</h2>
+    <div class="services">
+        <div class="card">Property search & premium rentals</div>
+        <div class="card">Residency & permit guidance</div>
+        <div class="card">Business & investor relocation</div>
+        <div class="card">Government documentation support</div>
+        <div class="card">Full relocation management</div>
+        <div class="card">Airport pickup & settlement assistance</div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Direct Contact</h2>
+    <p><strong>Phone:</strong> +355 69 322 4882</p>
+    <p><strong>Email:</strong> enoziu@yahoo.com</p>
+
+    <a class="button primary" href="tel:+355693224882">Call Now</a>
+    <a class="button whatsapp" href="https://wa.me/355693224882" target="_blank">WhatsApp</a>
+    <a class="button primary" href="mailto:enoziu@yahoo.com">Send Email</a>
+</section>
+
+<footer>
+    © 2026 Eno Ziu | Relocation Specialist Albania
+</footer>
+
+</body>
+</html>
